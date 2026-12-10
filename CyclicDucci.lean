@@ -778,7 +778,11 @@ theorem fixed_iff_repeat_classSums [CharP K 2] {n r a b d e : ℕ}
   · rintro ⟨w, hw, rfl⟩
     rw [← semi w, (fixed_block_iff_classSums hr hgap hdr he w).mpr hw]
 
-/-- At Mersenne lag the class-sum condition reduces to one parity check. -/
+/-- For the cyclic Ducci rule (Rule 60) in characteristic two, a word returns after
+`r = 2^b - 1 > 0` steps iff it repeats a zero-sum block of length `gcd n r`.
+Over `ZMod 2` this says one block has even parity. The least period can divide `r` properly.
+See Brown–Merzel (2007), Lemma 1 and equations (2)–(3), for the recurrence, and
+Kim et al. (arXiv:1905.10579), Lemma 9(2), for the finite-field trace criterion. -/
 theorem fixed_iff_repeat_zero_sum [CharP K 2] {n r b d : ℕ} [NeZero n] [NeZero d]
     (hr : 0 < r) (hgap : r+1 = 2^b) (hd : d = n.gcd r) (v : Fin n → K) :
     step^[r] v = v ↔ ∃ w : Fin d → K, (∑ i, w i) = 0 ∧ repeatBlock n w = v := by
