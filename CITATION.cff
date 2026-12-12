@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use these formal proofs or the accompanying report, please cite this software release."
+type: software
+title: "Binary Ducci sequences in Lean: a formal proof of the even-parity block criterion"
+authors:
+  - family-names: Mueller
+    given-names: Urs
+version: "1.0.0"
+date-released: "2026-12-12"
+repository-code: "https://github.com/ipt01titus/ducci-lean"
+url: "https://github.com/ipt01titus/ducci-lean/releases/tag/v1.0.0"
+license: Apache-2.0
+abstract: >-
+  For a binary ring of any positive length n and a positive return time
+  r = 2^b - 1, the words fixed after r cyclic Ducci steps are exactly the
+  repetitions of a block of length gcd(n,r) containing an even number of ones.
+  The Lean 4 proof and a worked example are accompanied by a Python verification
+  and a report relating the criterion to earlier results on Ducci sequences and
+  finite fields. Historical priority for this exact bit-ring formulation remains
+  open. OpenAI Codex wrote the Lean formalization and the Python verification,
+  researched the literature, and helped write the report and documentation.
+keywords:
+  - Ducci sequences
+  - Rule 60
+  - additive cellular automata
+  - Lean 4
+  - formal verification
+  - finite fields

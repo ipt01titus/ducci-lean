@@ -37,7 +37,7 @@ Für ein Lake-Projekt mit Lean `v4.33.1` diesen Eintrag zur `lakefile.toml` hinz
 [[require]]
 name = "ducci"
 git = "https://github.com/ipt01titus/ducci-lean.git"
-rev = "main"
+rev = "v1.0.0"
 ```
 
 Auf sechs Plätzen kehrt ein Wort nach drei Schritten genau dann zurück, wenn es aus zwei Kopien eines geraden Dreierblocks besteht. So kehrt `110110` zurück. Bei `100100` hat zwar das ganze Wort zwei Einsen, doch sein Dreierblock enthält nur eine. Die folgende Lean-Datei wendet den allgemeinen Satz auf diesen Ring an.
@@ -68,10 +68,10 @@ import Mathlib.Tactic.Find
 
 ## Selbst nachprüfen
 
-Das Projekt entstand mit Unterstützung von Codex. [Elan](https://lean-lang.org/install/) wählt die in `lean-toolchain` festgelegte Lean-Version 4.33.1. Das Lake-Manifest fixiert die Mathlib-Revision auf `0df444a360eaa60ab8c11dca51a86af692955474`.
+[Elan](https://lean-lang.org/install/) wählt die in `lean-toolchain` festgelegte Lean-Version 4.33.1. Das Lake-Manifest fixiert die Mathlib-Revision auf `0df444a360eaa60ab8c11dca51a86af692955474`.
 
 ```sh
-git clone https://github.com/ipt01titus/ducci-lean.git
+git clone --branch v1.0.0 https://github.com/ipt01titus/ducci-lean.git
 cd ducci-lean
 lake exe cache get
 lake --wfail build
@@ -84,3 +84,9 @@ python3 kontrolle.py
 ```
 
 Das Projekt steht unter der [Apache-Lizenz 2.0](LICENSE).
+
+## Zitieren und Mitwirkung
+
+Urs Mueller (2026). *Binary Ducci sequences in Lean: a formal proof of the even-parity block criterion*. Version 1.0.0. [Zitierdaten](CITATION.cff) · [GitHub-Release](https://github.com/ipt01titus/ducci-lean/releases/tag/v1.0.0)
+
+OpenAI Codex schrieb die Lean-Formalisierung und das Python-Prüfprogramm, recherchierte die Vorarbeiten und wirkte an Bericht und Dokumentation mit. Der Literaturvergleich oben erläutert, welche Aussagen bereits bekannt waren und welche Frage zur historischen Priorität offen ist.
