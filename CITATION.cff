@@ -6,6 +6,7 @@ authors:
   - family-names: Mueller
     given-names: Urs
 version: "1.0.0"
+doi: "10.5281/zenodo.25131720"
 date-released: "2026-12-12"
 repository-code: "https://github.com/ipt01titus/ducci-lean"
 url: "https://github.com/ipt01titus/ducci-lean/releases/tag/v1.0.0"

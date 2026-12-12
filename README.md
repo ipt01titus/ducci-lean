@@ -87,6 +87,8 @@ Das Projekt steht unter der [Apache-Lizenz 2.0](LICENSE).
 
 ## Zitieren und Mitwirkung
 
-Urs Mueller (2026). *Binary Ducci sequences in Lean: a formal proof of the even-parity block criterion*. Version 1.0.0. [Zitierdaten](CITATION.cff) · [GitHub-Release](https://github.com/ipt01titus/ducci-lean/releases/tag/v1.0.0)
+Urs Mueller (2026). *Binary Ducci sequences in Lean: a formal proof of the even-parity block criterion* (Version 1.0.0) [Software]. Zenodo. [https://doi.org/10.5281/zenodo.25131720](https://doi.org/10.5281/zenodo.25131720)
+
+[Zitierdaten](CITATION.cff) · [GitHub-Release](https://github.com/ipt01titus/ducci-lean/releases/tag/v1.0.0)
 
 OpenAI Codex schrieb die Lean-Formalisierung und das Python-Prüfprogramm, recherchierte die Vorarbeiten und wirkte an Bericht und Dokumentation mit. Der Literaturvergleich oben erläutert, welche Aussagen bereits bekannt waren und welche Frage zur historischen Priorität offen ist.
